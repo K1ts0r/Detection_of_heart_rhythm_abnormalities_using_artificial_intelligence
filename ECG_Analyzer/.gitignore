@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node_modules/
+*.npy
+data/raw/*
+model/saved_models/*
+reports/*
+.idea/
